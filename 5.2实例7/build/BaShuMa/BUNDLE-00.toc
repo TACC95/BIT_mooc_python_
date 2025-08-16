@@ -1,0 +1,3 @@
+([('BaShuMa',
+   '/Users/nilangqin/PycharmProjects/python_Study/北京理工大学_mooc_python_基础/5.2实例7/dist/BaShuMa',
+   'EXECUTABLE')],)
